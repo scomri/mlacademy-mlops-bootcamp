@@ -18,6 +18,10 @@ data/**
 # also keep all .gitkeep files
 !.gitkeep
 
+# keep small demo artifacts needed for container runs
+!data/**/*.parquet
+!data/**/*.cbm
+
 # ignore kedro-viz metadata
 .viz
 
